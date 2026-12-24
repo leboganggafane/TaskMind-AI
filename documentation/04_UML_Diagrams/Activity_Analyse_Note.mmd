@@ -1,0 +1,17 @@
+flowchart TD
+    A([Start]) --> B[Select or create note]
+    B --> C[Request AI analysis]
+    C --> D{API available?}
+    D -- No --> E[Display error; keep saved data]
+    E --> Z([End])
+    D -- Yes --> F[Generate summary and task suggestions]
+    F --> G[Display suggestions]
+    G --> H[User reviews and edits]
+    H --> I{Approve any tasks?}
+    I -- No --> J[Discard suggestions]
+    I -- Yes --> K[Validate task fields]
+    K --> L{Valid?}
+    L -- No --> H
+    L -- Yes --> M[Save approved tasks to SQLite]
+    J --> Z
+    M --> Z

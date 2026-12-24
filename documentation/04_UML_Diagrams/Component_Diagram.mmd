@@ -1,0 +1,12 @@
+flowchart TB
+    UI[Streamlit Presentation]
+    APP[Application Workflow]
+    AI[Gemini AI Service]
+    DBL[Database Repository]
+    GEM[Google Gemini API]
+    SQL[(SQLite Database)]
+    UI --> APP
+    APP --> AI
+    APP --> DBL
+    AI --> GEM
+    DBL --> SQL

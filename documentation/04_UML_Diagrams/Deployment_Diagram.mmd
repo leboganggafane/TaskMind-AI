@@ -1,0 +1,11 @@
+flowchart TB
+    subgraph Local Computer
+      Browser[Web Browser]
+      Streamlit[Python Streamlit Process]
+      SQLite[(Local SQLite File)]
+      Env[.env Configuration]
+      Browser <-->|localhost HTTP| Streamlit
+      Streamlit <--> SQLite
+      Env --> Streamlit
+    end
+    Streamlit <-->|HTTPS API request| Gemini[Google Gemini API]

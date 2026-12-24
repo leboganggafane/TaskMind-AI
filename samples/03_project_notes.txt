@@ -1,0 +1,5 @@
+Project discussion:
+The prototype is behind schedule and is a high priority.
+Lerato must test the login workflow by 2027-01-06.
+I will update the README after the tests are complete.
+The team agreed that the first demo will be held in February.

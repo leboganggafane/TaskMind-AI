@@ -1,0 +1,16 @@
+sequenceDiagram
+    actor User
+    participant UI as Streamlit UI
+    participant AI as AI Service
+    participant Gemini
+    participant DB as SQLite
+    User->>UI: Select saved note and analyse
+    UI->>AI: analyse_note(note content)
+    AI->>Gemini: Send prompt
+    Gemini-->>AI: Summary and task suggestions
+    AI-->>UI: Parsed result
+    UI-->>User: Display summary and editable tasks
+    User->>UI: Approve selected tasks
+    UI->>DB: Save approved tasks
+    DB-->>UI: Confirmation
+    UI-->>User: Show saved tasks

@@ -1,0 +1,20 @@
+erDiagram
+    NOTES ||--o{ TASKS : produces
+    NOTES {
+      INTEGER id PK
+      TEXT title
+      TEXT content
+      TEXT summary
+      TEXT created_at
+      TEXT updated_at
+    }
+    TASKS {
+      INTEGER id PK
+      INTEGER note_id FK
+      TEXT description
+      TEXT owner
+      TEXT due_date
+      TEXT priority
+      TEXT status
+      TEXT created_at
+    }

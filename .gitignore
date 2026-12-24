@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+
+# Local databases and database journals
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Local backups
+backup/
+backups/
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

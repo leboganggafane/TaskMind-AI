@@ -1,0 +1,25 @@
+flowchart LR
+    User([Single User])
+    subgraph TaskMind AI
+      UC1((Manage Notes))
+      UC2((Analyse Note))
+      UC3((Review Suggested Tasks))
+      UC4((Manage Tasks))
+      UC5((View Dashboard))
+      UC6((Ask AI Assistant))
+      UC7((Persist Data))
+    end
+    Gemini[(Gemini API)]
+    SQLite[(SQLite Database)]
+    User --> UC1
+    User --> UC2
+    User --> UC3
+    User --> UC4
+    User --> UC5
+    User --> UC6
+    UC2 --> Gemini
+    UC6 --> Gemini
+    UC1 --> SQLite
+    UC3 --> SQLite
+    UC4 --> SQLite
+    UC5 --> SQLite
