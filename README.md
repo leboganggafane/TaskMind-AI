@@ -64,11 +64,11 @@ Gemini is optional. Core note and task management features and native intelligen
 ### 1. Clone the repository
 
 ```cmd
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/leboganggafane/TaskMind-AI.git
 cd TaskMind-AI
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with the actual public repository URL.
+The repository is publicly available on GitHub at https://github.com/leboganggafane/TaskMind-AI.
 
 ### 2. Create a virtual environment
 
@@ -249,9 +249,9 @@ This demonstrates the importance of provider fallback and local processing.
 - [x] Automated test suite implemented.
 - [x] 84 automated tests passing.
 - [x] Three sample note sets manually tested.
-- [ ] Complete final documentation review.
-- [ ] Inspect repository for secrets and unnecessary files.
-- [ ] Publish the project to a public GitHub repository.
+- [x] Complete final documentation review.
+- [x] Inspect repository for secrets and unnecessary files.
+- [x] Publish the project to a public GitHub repository.
 
 ## Reference
 
